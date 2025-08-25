@@ -205,3 +205,15 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+```gitignore
+# Файл с переменными окружения (содержит секреты)
+.env
+
+# Файлы результатов выполнения скрипта
+*.csv
+*.json
+octo_check_report.md
+
+# Служебные папки IDE
+.vscode/
+.idea/
